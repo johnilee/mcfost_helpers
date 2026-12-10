@@ -6,6 +6,9 @@ Each script is a short, editable starting point. Run it from the main model dire
 ## Observables
 - `plot_SED.py` - SED in Jy vs mm, from `data_th/sed_rt.fits.gz`
 - `plot_image.py` - image at one wavelength, from `data_<wl>/RT.fits.gz`
+- `plot_optical_depth.py` - optical depth map and tau=1 surface (height in the image plane, and z/r vs r),
+  from `data_<wl>/tau_map.fits.gz` and `data_<wl>/tau=1_surface.fits.gz`.
+  Made with `mcfost <file>.para -img <wl> -tau_map -tau=1_surface`
 
 ## Disk structure
 These need the disk structure files, made with `mcfost <file>.para -disk_struct`.
